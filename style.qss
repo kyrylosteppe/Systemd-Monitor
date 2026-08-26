@@ -1,0 +1,30 @@
+/* style.qss */
+QMainWindow { background-color: #121212; }
+
+QTreeWidget {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+    border: none;
+    alternate-background-color: #252525;
+}
+
+QHeaderView::section {
+    background-color: #333333;
+    color: #ffffff;
+    padding: 8px;
+    border: none;
+    font-weight: bold;
+}
+
+QLineEdit {
+    background-color: #2c2c2c;
+    color: white;
+    border: 1px solid #444;
+    padding: 8px;
+    border-radius: 4px;
+}
+
+QTreeWidget::item:selected {
+    background-color: #007acc;
+    color: white;
+}
